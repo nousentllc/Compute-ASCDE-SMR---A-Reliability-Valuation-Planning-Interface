@@ -1,5 +1,12 @@
 # Nous Enterprises — UEVF / Compute-ASCDE
 
+## Manuscripts and preservation · December 13, 2026
+
+[Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
+
+The committed manuscript sources are indexed with their exact identities. A fresh compiled PDF was not established in this reconciliation; the catalog records the observed dependency or build gap.
+
+
 This repository hosts the working research stack behind **UEVF** and **Compute-ASCDE**: a reliability-complete valuation and planner interface for AI campuses, interconnection decisions, and grid-constrained power procurement.
 
 The core thesis is simple: **MW-block planning fails for modern compute**. What matters is the joint geometry of (i) **goodput conversion** (useful tokens per facility joule), (ii) **workload stiffness** (cost + reliability penalty of interruption), and (iii) **temporal densification / sprinting**, because these primitives determine **seasonal tail coincidence** with scarcity hours and therefore the **reliability externality** imposed on the grid.
