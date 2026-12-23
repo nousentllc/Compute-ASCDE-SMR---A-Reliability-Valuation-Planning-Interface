@@ -1,5 +1,33 @@
 # Nous Enterprises — UEVF / Compute-ASCDE
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 8b1b55e98](https://github.com/nousentllc/Compute-ASCDE-SMR---A-Reliability-Valuation-Planning-Interface/tree/8b1b55e98a10d21d34d82c1d2fb5d4e42e3032f1)
+
+### Manuscript and publication
+
+[Compute, ASCDE and the SMR planning interface](Compute-ASCDE-SMR.tex) is available as manuscript source. The [catalog](docs/ARTIFACT_CATALOG.md) records the gap in compiled coverage.
+
+### Findings and implications
+
+Two facilities with the same average demand may deliver different useful work and tolerate different interruptions. Goodput and workload stiffness affect the value of serving each load.
+
+### Verification and Lean coverage
+
+The planning equations connect workload and energy assumptions in model scenarios. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+A load factor alone loses the timing and cost of interrupting a compute sprint.
+
+### Open questions
+
+How much of the ranking survives measured workloads and uncertainty in interruption penalties?
+
+### Versions and reproduction
+
+Vary tokens per facility joule and the interruption penalty separately while holding the power budget fixed. [Recorded file identities](docs/artifact-manifest-2026-12-13.json)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
@@ -32,13 +60,9 @@ Active research and tooling. The goal is a clean, reproducible interface suitabl
 - Monte Carlo evaluation,
 - and decision support under ISO/RTO deliverability and reliability constraints.
 
-## Quick navigation (typical)
-- `papers/` — LaTeX sources and compiled PDFs (Compute-ASCDE variants, SMR coupling notes)
-- `appendices/` — derivations, proofs, calibration protocols, verification kernels
-- `data/` — (optional) anonymized/synthetic traces + schema notes
-- `code/` — calibration scripts, Monte Carlo drivers, plotting utilities
+## Project files
 
-(Directory names may evolve; treat this README as the intent-level map.)
+The [planning manuscript](Compute-ASCDE-SMR.tex) is the research artifact here. The scenario tools described above are development goals.
 
 ## Citation / attribution
 If you use this framework in analysis, benchmarking, or planning work, cite the relevant manuscript(s) in `papers/` and reference this repository as the implementation/workbench.
